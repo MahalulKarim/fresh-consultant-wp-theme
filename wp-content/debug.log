@@ -1,0 +1,9 @@
+[07-Dec-2026 14:00:59 UTC] Automatic updates starting...
+[07-Dec-2026 14:00:59 UTC] Automatic updates complete.
+[07-Dec-2026 15:12:51 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\laragon\www\fresh-consultant\wp-content\themes\fresh-consultant\functions.php on line 228
+[07-Dec-2026 15:13:12 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\laragon\www\fresh-consultant\wp-content\themes\fresh-consultant\functions.php on line 228
+[07-Dec-2026 15:13:12 UTC] PHP Notice:  Fungsi _load_textdomain_just_in_time ditulis secara <strong>tidak benar</strong>. Pemuatan terjemahan untuk domain <code>fresh-consultant</code> dipicu terlalu dini. Ini biasanya merupakan indikator bahwa ada beberapa kode di plugin atau tema yang dieksekusi terlalu dini. Terjemahan harus dimuat pada tindakan <code>init</code> atau setelahnya. Silakan lihat <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging di WordPress</a> untuk informasi lebih lanjut. (Pesan ini ditambahkan pada versi 6.7.0.) in C:\laragon\www\fresh-consultant\wp-includes\functions.php on line 6260
+[07-Dec-2026 15:13:16 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in C:\laragon\www\fresh-consultant\wp-content\themes\fresh-consultant\functions.php on line 228
+[07-Dec-2026 15:15:13 UTC] PHP Parse error:  Unclosed '{' on line 256 in C:\laragon\www\fresh-consultant\wp-content\themes\fresh-consultant\functions.php on line 258
+[07-Dec-2026 15:30:51 UTC] PHP Warning:  Undefined variable $kontak_url in C:\laragon\www\fresh-consultant\wp-content\themes\fresh-consultant\header.php on line 53
+[07-Dec-2026 15:30:51 UTC] PHP Deprecated:  ltrim(): Passing null to parameter #1 ($string) of type string is deprecated in C:\laragon\www\fresh-consultant\wp-includes\formatting.php on line 4558

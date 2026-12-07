@@ -1,0 +1,15 @@
+# WordPress core & generated files
+wp-config.php
+wp-content/uploads/*
+!wp-content/uploads/.gitkeep
+wp-content/cache/
+wp-content/backup*/
+wp-content/upgrade/
+wp-content/wflogs/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+*.log

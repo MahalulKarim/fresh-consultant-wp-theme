@@ -1,0 +1,238 @@
+
+/*
+Theme Name: Fresh Consultant
+Theme URI: https://example.com/
+Author: Fresh Consultant Developer
+Description: Custom responsive WordPress theme for Fresh Consultant training website.
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 8.1
+Text Domain: fresh-consultant
+*/
+
+/* GLOBAL */
+:root {
+    --primary: #2053ad;
+    --primary-dark: #061431;
+    --secondary: #eaf0fa;
+    --text: #171717;
+    --muted: #8c96a8;
+    --white: #ffffff;
+    --font-main: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    color: var(--text);
+    background: #f7f9fc;
+    font-size: 15px;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+.section-padding {
+    padding: 75px 0;
+}
+
+.btn-primary-custom {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 30px;
+    padding: 12px 23px;
+    transition: .3s ease;
+}
+
+.btn-primary-custom:hover {
+    background: #123d88;
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/* HEADER */
+.site-header {
+    position: absolute;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    transition: .3s ease;
+}
+
+.site-header.scrolled {
+    position: fixed;
+    background: rgba(4, 17, 43, .96);
+    padding: 10px 0;
+    box-shadow: 0 3px 15px rgba(0,0,0,.1);
+}
+
+.site-header .nav-link {
+    color: #fff;
+    font-size: 14px;
+    padding: 10px 15px !important;
+}
+
+.site-header .nav-link:hover {
+    color: #9dbdf6;
+}
+
+/* HERO */
+.hero-section {
+    position: relative;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(
+        90deg,
+        rgba(3, 15, 40, .82),
+        rgba(3, 15, 40, .42)
+    ), #172d50;
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding-top: 80px;
+}
+
+.hero-content h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* TRAINING */
+.training-section {
+    padding: 70px 0;
+    background: #fff;
+}
+
+.training-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 100%;
+    min-height: 100px;
+    padding: 12px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    transition: .3s ease;
+}
+
+.training-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+.training-card img {
+    width: 78px;
+    height: 76px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.training-card h5 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.training-meta {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.training-badge {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    font-size: 10px;
+    padding: 4px 9px;
+    border-radius: 20px;
+    margin-bottom: 5px;
+}
+
+/* FOOTER */
+.site-footer {
+    background: #020e29;
+    color: white;
+    padding: 65px 0 25px;
+}
+
+.site-footer a {
+    color: #fff;
+}
+
+.site-footer a:hover {
+    color: #8eb5ff;
+}
+
+.footer-heading {
+    color: #7da6e9;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+    .site-header {
+        background: #061431;
+    }
+
+    .site-header .navbar-collapse {
+        padding: 15px;
+        background: #061431;
+        border-radius: 12px;
+    }
+
+    .hero-section {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-padding,
+    .training-section {
+        padding: 45px 0;
+    }
+
+    .hero-section {
+        min-height: 360px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .training-card img {
+        width: 68px;
+        height: 68px;
+    }
+}
